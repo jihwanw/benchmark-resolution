@@ -5,6 +5,7 @@ authors:
   - family-names: Woo
     given-names: Jihwan
     affiliation: Amazon Web Services, Seoul, Republic of Korea
+    orcid: "https://orcid.org/0000-0002-0424-0242"
 repository-code: "https://github.com/jihwanw/benchmark-resolution"
 license: MIT
 date-released: 2026-11-09
