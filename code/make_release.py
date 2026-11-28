@@ -17,6 +17,8 @@ MEMO = ROOT / 'ideas' / '2026-11-01_benchmark_resolution.md'
 JOSAA = Path('/Users/jihwanw/PhD/AI/JEI_IntrinsicUQ/revision_2026-08/paper_josaa/numbers_josaa.tex')
 OUT = ROOT / 'release' / 'benchmark-resolution'
 REPO_URL = 'https://github.com/jihwanw/benchmark-resolution'
+VERSION_DOI = '10.5281/zenodo.24618158'   # Zenodo record of release v1.0-submission (minted 2026-11-28)
+CONCEPT_DOI = '10.5281/zenodo.24618157'   # resolves to the latest archived version
 BUCKET_RE = re.compile(r's3://[^/\s]+')   # any bucket name -> placeholder
 
 
@@ -224,7 +226,8 @@ are in `code/history/`, and the results they produced in `results/*_pre20261104.
 README = f"""# Benchmark Resolution: What a Few-Scene Benchmark Can and Cannot Decide — code, records, and generators
 
 Author: Jihwan Woo (Amazon Web Services, Seoul). Companion repository to the manuscript "Benchmark Resolution: What a Few-Scene
-Benchmark Can and Cannot Decide" (International Journal of Computer Vision, in preparation / under review). Repository: {REPO_URL}
+Benchmark Can and Cannot Decide" (International Journal of Computer Vision, under review). Repository: {REPO_URL}
+Archived release: v1.0-submission, DOI https://doi.org/{VERSION_DOI} (concept DOI https://doi.org/{CONCEPT_DOI} always resolves to the latest version).
 
 Every number, table, and figure in the manuscript is generated from the files in this repository by the scripts in `paper/`.
 
@@ -290,8 +293,7 @@ site.
 Code: MIT (see `LICENSE`). Result records are released under the same terms; they contain scores only, no dataset images.
 
 ## Citation
-J. Woo, "Benchmark Resolution: What a Few-Scene Benchmark Can and Cannot Decide," code and result records, {REPO_URL} (2026).
-A DOI for the archived release will be added on acceptance.
+J. Woo, "Benchmark Resolution: What a Few-Scene Benchmark Can and Cannot Decide," code and result records, v1.0-submission, Zenodo, https://doi.org/{VERSION_DOI} (2026). Repository: {REPO_URL}.
 """
 
 LICENSE = """MIT License
@@ -328,8 +330,10 @@ authors:
     affiliation: Amazon Web Services, Seoul, Republic of Korea
     orcid: "https://orcid.org/0000-0002-0424-0242"
 repository-code: "{REPO_URL}"
+doi: {VERSION_DOI}
+version: v1.0-submission
 license: MIT
-date-released: 2026-11-09
+date-released: 2026-11-28
 """
 
 # Zenodo metadata read by the GitHub-Zenodo integration when a release is created (2026-11-28).

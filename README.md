@@ -1,7 +1,8 @@
 # Benchmark Resolution: What a Few-Scene Benchmark Can and Cannot Decide — code, records, and generators
 
 Author: Jihwan Woo (Amazon Web Services, Seoul). Companion repository to the manuscript "Benchmark Resolution: What a Few-Scene
-Benchmark Can and Cannot Decide" (International Journal of Computer Vision, in preparation / under review). Repository: https://github.com/jihwanw/benchmark-resolution
+Benchmark Can and Cannot Decide" (International Journal of Computer Vision, under review). Repository: https://github.com/jihwanw/benchmark-resolution
+Archived release: v1.0-submission, DOI https://doi.org/10.5281/zenodo.24618158 (concept DOI https://doi.org/10.5281/zenodo.24618157 always resolves to the latest version).
 
 Every number, table, and figure in the manuscript is generated from the files in this repository by the scripts in `paper/`.
 
@@ -67,5 +68,4 @@ site.
 Code: MIT (see `LICENSE`). Result records are released under the same terms; they contain scores only, no dataset images.
 
 ## Citation
-J. Woo, "Benchmark Resolution: What a Few-Scene Benchmark Can and Cannot Decide," code and result records, https://github.com/jihwanw/benchmark-resolution (2026).
-A DOI for the archived release will be added on acceptance.
+J. Woo, "Benchmark Resolution: What a Few-Scene Benchmark Can and Cannot Decide," code and result records, v1.0-submission, Zenodo, https://doi.org/10.5281/zenodo.24618158 (2026). Repository: https://github.com/jihwanw/benchmark-resolution.

@@ -7,5 +7,7 @@ authors:
     affiliation: Amazon Web Services, Seoul, Republic of Korea
     orcid: "https://orcid.org/0000-0002-0424-0242"
 repository-code: "https://github.com/jihwanw/benchmark-resolution"
+doi: 10.5281/zenodo.24618158
+version: v1.0-submission
 license: MIT
-date-released: 2026-11-09
+date-released: 2026-11-28
